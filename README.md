@@ -1,16 +1,62 @@
-# React + Vite
+# Loan EMI Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive Loan EMI Calculator built using React.js and Vite. This application helps users calculate monthly loan payments, understand interest costs, and manage their calculation history with an interactive user interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **EMI Calculation:** Calculate monthly EMI based on loan amount, annual interest rate, and loan tenure.
+- **EMI Result Popup:** Display EMI calculation results in a separate popup.
+- **Calculation History:** View previously calculated loan details.
+- **Chat Assistant:** Interactive chat box for user assistance.
+- **Multi-Language Support:** Language selection for a better user experience.
+- **EMI Formula Information:** Learn how the EMI formula works.
+- **Input Validation:** Validate user inputs and prevent invalid calculations.
+- **Background Animation:** Animated star background for an enhanced visual experience.
+- **Responsive Design:** Works across desktop, tablet, and mobile devices.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
 
-## Expanding the Oxlint configuration
+## EMI Formula
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+EMI = P × R × (1 + R)^N / ((1 + R)^N - 1)
+
+Where:
+- P = Principal Loan Amount
+- R = Monthly Interest Rate
+- N = Loan Tenure in Months
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   `git clone https://github.com/Sasikumar-QA/loan-emi-calculator.git`
+
+2. Navigate to the project directory:
+
+   `cd loan-emi-calculator`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+## Production Build
+
+`npm run build`
+
+## GitHub Repository
+
+https://github.com/Sasikumar-QA/loan-emi-calculator
+
+## Author
+
+Sasikumar B
